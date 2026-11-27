@@ -55,6 +55,24 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 - **What broke, and how we fixed it:** Nothing broke.
 - **Committed?** no
 
+### Session — 2026-11-27 — driver: Copilot
+
+- **Goal for this session:** Create separate pathways for businesses seeking teams and teams seeking sponsors.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "seperate pathways for business seeking teams, and team seeking sponsers."
+- **What worked:** Added two clear home-page pathway cards and matching Explore filters for each audience.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
+### Session — 2026-11-27 — driver: Copilot
+
+- **Goal for this session:** Add sponsorship request actions with confirmation feedback.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "add a sponshorship request button with confrimation messages"
+- **What worked:** Added lime-green request buttons to Explore cards, with inline confirmed-request messages and disabled sent states.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
 ---
 
 ## Things that broke (running list)

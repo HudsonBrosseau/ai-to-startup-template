@@ -132,10 +132,56 @@ h1 { line-height: 1.2; color: var(--navy); }
   color: var(--brand-dark);
 }
 
-.steps {
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 4px;
+}
+.card-actions .button {
+  margin-top: 0;
+}
+.request-button:disabled {
+  cursor: default;
+  opacity: 0.82;
+  transform: none;
+}
+.request-confirmation {
+  margin-top: 12px !important;
+  padding: 10px 12px;
+  border: 1px solid rgba(8, 127, 121, 0.22);
+  border-radius: 8px;
+  background: var(--surface-soft);
+  color: var(--brand-dark);
+  font-weight: 600;
+}
+
+.pathways {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 16px;
+}
+
+.pathway-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 220px;
+  border-top: 5px solid var(--brand);
+}
+.pathway-card h2 {
+  font-size: 1.35rem;
+  margin-top: 8px;
+}
+.pathway-card p:not(.eyebrow) {
+  flex-grow: 1;
+}
+.pathway-card .button {
+  margin-top: 12px;
+}
+.team-pathway {
+  border-top-color: var(--accent);
 }
 
 /* ---------- Cards (used everywhere) ---------- */

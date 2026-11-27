@@ -34,22 +34,22 @@
         <p class="lead" id="pitch">
           NextPlay Sports helps local businesses sponsor youth sports and helps players and teams find the support they need to compete, grow, and stay active.
         </p>
-        <a class="button" href="#explore">Explore sponsorship opportunities</a>
+        <a class="button" href="#explore">Explore opportunities</a>
       </div>
 
-      <div class="steps">
-        <div class="card">
-          <h2>1. Find a partnership</h2>
-          <p>Businesses browse youth teams, players, leagues, and events that match their community goals.</p>
-        </div>
-        <div class="card">
-          <h2>2. Choose a sponsorship</h2>
-          <p>Teams and athletes showcase their needs, while sponsors select an opportunity that fits their budget.</p>
-        </div>
-        <div class="card">
-          <h2>3. Support local sport</h2>
-          <p>Funds help cover gear, fees, travel, and facilities while businesses build meaningful local connections.</p>
-        </div>
+      <div class="pathways" aria-label="Choose your NextPlay pathway">
+        <article class="card pathway-card business-pathway">
+          <p class="eyebrow">For businesses</p>
+          <h2>Find a team to sponsor</h2>
+          <p>Discover youth sports teams and community programs that match your goals and budget.</p>
+          <a class="button pathway-link" href="#explore" data-pathway="business">Browse sports teams</a>
+        </article>
+        <article class="card pathway-card team-pathway">
+          <p class="eyebrow">For teams</p>
+          <h2>Find sponsorship opportunities</h2>
+          <p>Explore businesses and sponsorship options that can help your players access gear, travel, and facilities.</p>
+          <a class="button pathway-link" href="#explore" data-pathway="team">Find sponsors</a>
+        </article>
       </div>
     </section>
 
@@ -57,8 +57,8 @@
          VIEW 2: EXPLORE — a list built from the fake data in data.js.
          ======================================================= -->
     <section id="explore" data-view hidden>
-      <h1>Explore</h1>
-      <p class="muted">Browse sports teams and find fictional sponsorship opportunities for local businesses.</p>
+      <h1 id="explore-heading">Explore</h1>
+      <p class="muted" id="explore-intro">Browse sports teams and find fictional sponsorship opportunities for local businesses.</p>
 
       <div class="explore-filters">
         <label class="search">
@@ -73,6 +73,7 @@
             <option value="Sports Team">Sports teams</option>
             <option value="Business Opportunity">Business opportunities</option>
             <option value="Sponsorship Opportunity">Sponsorship opportunities</option>
+            <option value="Team">Team sponsorship opportunities</option>
           </select>
         </label>
       </div>

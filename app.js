@@ -79,6 +79,27 @@
   const categoryFilter = document.getElementById("category-filter");
   const emptyMessage = document.getElementById("empty-message");
   const savedCount = document.getElementById("saved-count");
+  const exploreHeading = document.getElementById("explore-heading");
+  const exploreIntro = document.getElementById("explore-intro");
+
+  function setPathway(pathway) {
+    if (pathway === "business") {
+      categoryFilter.value = "Sports Team";
+      exploreHeading.textContent = "Sports teams for businesses";
+      exploreIntro.textContent = "Browse youth teams seeking local business support.";
+    } else if (pathway === "team") {
+      categoryFilter.value = "Team";
+      exploreHeading.textContent = "Sponsorship opportunities for teams";
+      exploreIntro.textContent = "Browse business and sponsorship opportunities for youth sports teams.";
+    }
+    renderListings();
+  }
+
+  document.querySelectorAll(".pathway-link").forEach(function (link) {
+    link.addEventListener("click", function () {
+      setPathway(link.dataset.pathway);
+    });
+  });
 
   function makeCard(item) {
     const card = document.createElement("article");
@@ -104,7 +125,28 @@
       toggleSaved(item.id);
     });
 
-    card.append(tag, title, text, button);
+    const requestButton = document.createElement("button");
+    requestButton.type = "button";
+    requestButton.className = "button request-button";
+    requestButton.textContent = "Request sponsorship";
+    requestButton.addEventListener("click", function () {
+      requestButton.textContent = "Request sent ✓";
+      requestButton.disabled = true;
+      confirmation.hidden = false;
+    });
+
+    const confirmation = document.createElement("p");
+    confirmation.className = "request-confirmation";
+    confirmation.setAttribute("role", "status");
+    confirmation.setAttribute("aria-live", "polite");
+    confirmation.hidden = true;
+    confirmation.textContent = "Sponsorship request sent for " + item.name + ".";
+
+    const actions = document.createElement("div");
+    actions.className = "card-actions";
+    actions.append(button, requestButton);
+
+    card.append(tag, title, text, actions, confirmation);
     return card;
   }
 
@@ -124,7 +166,10 @@
     const matches = LISTINGS.filter(function (item) {
       const text = (item.name + " " + item.category + " " + item.description).toLowerCase();
       const matchesQuery = text.indexOf(query) !== -1;
-      const matchesCategory = category === "All" || item.category === category;
+      const matchesCategory = category === "All"
+        || (category === "Team"
+          ? item.category === "Business Opportunity" || item.category === "Sponsorship Opportunity"
+          : item.category === category);
       return matchesQuery && matchesCategory;
     });
 
