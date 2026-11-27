@@ -46,6 +46,15 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 - **What broke, and how we fixed it:** Nothing broke.
 - **Committed?** no
 
+### Session — 2026-11-27 — driver: Copilot
+
+- **Goal for this session:** Center the main headline card and emphasize the branding and key buttons.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "centre the main headline card so it aligns with the options underneath, make the nextplay sports branding larger and use lime green for important buttons to stand out"
+- **What worked:** The hero card now fills and centers with the options grid, the brand is larger, and lime green remains the standout button colour.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
 ---
 
 ## Things that broke (running list)
