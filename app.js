@@ -225,9 +225,33 @@
   locationFilter.addEventListener("change", renderListings);
   budgetFilter.addEventListener("change", renderListings);
 
+  const businessSlider = document.getElementById("business-slider");
+  const teamSlider = document.getElementById("team-slider");
+  const businessCount = document.getElementById("business-count");
+  const teamCount = document.getElementById("team-count");
+  const connectionCount = document.getElementById("connection-count");
+  const connectionExplanation = document.getElementById("connection-explanation");
+
+  function updateNetworkSimulation() {
+    const businesses = Number(businessSlider.value);
+    const teams = Number(teamSlider.value);
+    const connections = businesses * teams;
+
+    businessCount.textContent = businesses.toLocaleString();
+    teamCount.textContent = teams.toLocaleString();
+    connectionCount.textContent = connections.toLocaleString();
+    connectionExplanation.textContent = businesses.toLocaleString() + " businesses × "
+      + teams.toLocaleString() + " teams = " + connections.toLocaleString()
+      + " possible connections.";
+  }
+
+  businessSlider.addEventListener("input", updateNetworkSimulation);
+  teamSlider.addEventListener("input", updateNetworkSimulation);
+
   // ----------------------------------------------------------
   // 5. Start up.
   // ----------------------------------------------------------
+  updateNetworkSimulation();
   renderListings();
   showView();
 })();

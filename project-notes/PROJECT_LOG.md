@@ -12,6 +12,15 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 ### Session — 2026-11-27 — driver: Copilot
 
+- **Goal for this session:** Add a network effects simulation with adjustable business and team counts.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "add a networks effects page that shows how how the website gets more useful as more businesses and sports teams join, add two sliders that lets people change the numbers of businesses and teams and can you show how many sponsorship connections can be made, make sure its labeled a simulation"
+- **What worked:** Added a dedicated Network Effects page with live business/team sliders and a clearly labeled potential-connection simulation.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
+### Session — 2026-11-27 — driver: Copilot
+
 - **Goal for this session:** Show businesses seeking to sponsor teams and let teams filter offers by sport, location, and budget.
 - **Key prompts we gave Copilot** (paste the important ones):
   1. "Can you change the find sponsors page so it actually shows businesses looking to sponsor sports teams. Add some made up local businesses and show how much money they're willing to offer where they're located and what sports they want to sponsor. Also add filters so teams can search by sport, location and budget. Keep the colours and layout the same though."
