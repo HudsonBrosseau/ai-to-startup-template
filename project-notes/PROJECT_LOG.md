@@ -3,24 +3,39 @@
 Keep this up to date as you go — a few lines per work session is enough. It's much harder to reconstruct at the end.
 
 **Team name:**
-**Startup name:**
-**Live site link:**
+**Startup name:** NextPlay Sports
+**Live site link:** http://localhost:8000
 
 ---
 
 ## Work sessions
 
-Copy this block for each session.
+### Session — 2026-11-01 — driver: Dave
 
-### Session — [date] — driver: [first name]
+- **Goal for this session:** Create the initial NextPlay Sports prototype project and set up the starter website files.
+- **Key prompts we gave Copilot:** Initial project setup and starter repository commit.
+- **What worked:** The HTML, CSS, JavaScript, data, and project documentation were added successfully.
+- **What broke, and how we fixed it:** Nothing recorded.
+- **Committed?** yes — `10709b7` — Initial commit
 
-- **Goal for this session:**
+### Session — 2026-11-27 — driver: Hudson
+
+- **Goal for this session:** Describe NextPlay Sports on the website and launch a local preview.
 - **Key prompts we gave Copilot** (paste the important ones):
-  1.
-  2.
-- **What worked:**
-- **What broke, and how we fixed it:**
-- **Committed?** yes / no — commit message:
+  1. "Our startup idea is: **[sports sponsorship agencies]**. Our customers are **[businesses and players]**, and the problem we solve is **[connecting businesses to youth sports]**. Update `data.js` and the text in `index.html` so the site describes our startup. Don't change the layout yet."
+  2. "create a website to do this and open it"
+- **What worked:** Updated the startup name, tagline, pitch, process steps, about text, and six fictional youth sports sponsorship listings without changing the layout.
+- **What broke, and how we fixed it:** Nothing broke. The site was served locally and verified with an HTTP 200 response.
+- **Committed?** yes — `ae669bc` — website made
+
+### Session — 2026-11-27 — driver: Hudson
+
+- **Goal for this session:** Let users browse sports teams and business or sponsorship opportunities.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "browse potential sports teams, browse business opportunities, filter sponsorship opportunities"
+- **What worked:** Added search and opportunity-type filtering to the Explore page while preserving saved listings.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no — commit message: `Added sponsorship browsing filters`
 
 ---
 

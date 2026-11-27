@@ -17,10 +17,10 @@ const STARTUP = {
 };
 
 const LISTINGS = [
-  { id: 1, name: "Community Basketball Tournament", category: "Team Sponsorship", description: "A youth basketball tournament seeking sponsors for uniforms, venue costs, and player awards." },
-  { id: 2, name: "Rising Soccer Academy", category: "Player Sponsorship", description: "A youth soccer academy helping promising players cover registration fees and training expenses." },
-  { id: 3, name: "All-Star Baseball League", category: "League Sponsorship", description: "A community baseball league offering local businesses season-long brand visibility." },
-  { id: 4, name: "Girls on the Field", category: "Team Sponsorship", description: "A youth softball team looking for partners to fund travel, equipment, and tournament entry." },
-  { id: 5, name: "Next Generation Hockey", category: "Player Sponsorship", description: "A hockey development program connecting athletes with sponsors for gear and ice time." },
-  { id: 6, name: "Youth Track Challenge", category: "Event Sponsorship", description: "A seasonal track event giving businesses opportunities to support races and celebrate young athletes." }
+  { id: 1, name: "Community Basketball Tournament", category: "Sports Team", description: "A youth basketball team seeking sponsors for uniforms, venue costs, and player awards." },
+  { id: 2, name: "Rising Soccer Academy", category: "Sports Team", description: "A youth soccer team helping promising players cover registration fees and training expenses." },
+  { id: 3, name: "All-Star Baseball League", category: "Business Opportunity", description: "A community baseball league offering local businesses season-long brand visibility." },
+  { id: 4, name: "Girls on the Field", category: "Sports Team", description: "A youth softball team looking for partners to fund travel, equipment, and tournament entry." },
+  { id: 5, name: "Local Hockey Gear Partners", category: "Business Opportunity", description: "Hockey businesses can sponsor athlete gear packages and earn exposure at local training events." },
+  { id: 6, name: "Youth Track Challenge", category: "Sponsorship Opportunity", description: "A seasonal track event giving businesses opportunities to support races and celebrate young athletes." }
 ];

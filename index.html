@@ -58,16 +58,28 @@
          ======================================================= -->
     <section id="explore" data-view hidden>
       <h1>Explore</h1>
-      <p class="muted">Browse fictional youth sports opportunities available for business sponsorship.</p>
+      <p class="muted">Browse sports teams and find fictional sponsorship opportunities for local businesses.</p>
 
-      <label class="search">
-        <span>Search</span>
-        <input type="search" id="search-box" placeholder="Type to filter…">
-      </label>
+      <div class="explore-filters">
+        <label class="search">
+          <span>Search</span>
+          <input type="search" id="search-box" placeholder="Search teams or opportunities…">
+        </label>
+
+        <label class="filter">
+          <span>Opportunity type</span>
+          <select id="category-filter">
+            <option value="All">All opportunities</option>
+            <option value="Sports Team">Sports teams</option>
+            <option value="Business Opportunity">Business opportunities</option>
+            <option value="Sponsorship Opportunity">Sponsorship opportunities</option>
+          </select>
+        </label>
+      </div>
 
       <p class="muted" id="saved-count"></p>
       <div class="grid" id="listing-grid"></div>
-      <p class="empty" id="empty-message" hidden>Nothing matches your search.</p>
+      <p class="empty" id="empty-message" hidden>Nothing matches your filters.</p>
     </section>
 
     <!-- =======================================================

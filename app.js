@@ -76,6 +76,7 @@
   // ----------------------------------------------------------
   const grid = document.getElementById("listing-grid");
   const searchBox = document.getElementById("search-box");
+  const categoryFilter = document.getElementById("category-filter");
   const emptyMessage = document.getElementById("empty-message");
   const savedCount = document.getElementById("saved-count");
 
@@ -119,9 +120,12 @@
 
   function renderListings() {
     const query = searchBox.value.trim().toLowerCase();
+    const category = categoryFilter.value;
     const matches = LISTINGS.filter(function (item) {
       const text = (item.name + " " + item.category + " " + item.description).toLowerCase();
-      return text.indexOf(query) !== -1;
+      const matchesQuery = text.indexOf(query) !== -1;
+      const matchesCategory = category === "All" || item.category === category;
+      return matchesQuery && matchesCategory;
     });
 
     grid.replaceChildren.apply(grid, matches.map(makeCard));
@@ -132,6 +136,7 @@
   }
 
   searchBox.addEventListener("input", renderListings);
+  categoryFilter.addEventListener("change", renderListings);
 
   // ----------------------------------------------------------
   // 5. Start up.
