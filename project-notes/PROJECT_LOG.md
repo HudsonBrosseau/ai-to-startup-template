@@ -37,6 +37,15 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 - **What broke, and how we fixed it:** Nothing broke.
 - **Committed?** no — commit message: `Added sponsorship browsing filters`
 
+### Session — 2026-11-27 — driver: Copilot
+
+- **Goal for this session:** Add a more visually appealing sports-inspired colour palette.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "Lets add colours to the website to make it look more visually appealing"
+- **What worked:** Added a cohesive navy, teal, lime, and soft background palette with improved cards, header, hero, and controls.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
 ---
 
 ## Things that broke (running list)
