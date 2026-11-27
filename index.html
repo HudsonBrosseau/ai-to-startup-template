@@ -63,7 +63,7 @@
       <div class="explore-filters">
         <label class="search">
           <span>Search</span>
-          <input type="search" id="search-box" placeholder="Search teams or opportunities…">
+          <input type="search" id="search-box" placeholder="Search businesses, sports or locations…">
         </label>
 
         <label class="filter">
@@ -74,6 +74,40 @@
             <option value="Business Opportunity">Business opportunities</option>
             <option value="Sponsorship Opportunity">Sponsorship opportunities</option>
             <option value="Team">Team sponsorship opportunities</option>
+          </select>
+        </label>
+
+        <label class="filter">
+          <span>Sport</span>
+          <select id="sport-filter">
+            <option value="All">All sports</option>
+            <option>Baseball</option>
+            <option>Basketball</option>
+            <option>Hockey</option>
+            <option>Soccer</option>
+            <option>Softball</option>
+            <option>Track &amp; Field</option>
+          </select>
+        </label>
+
+        <label class="filter">
+          <span>Business location</span>
+          <select id="location-filter">
+            <option value="All">All locations</option>
+            <option>Antigonish</option>
+            <option>Guysborough</option>
+            <option>New Glasgow</option>
+            <option>Port Hawkesbury</option>
+          </select>
+        </label>
+
+        <label class="filter">
+          <span>Minimum offer</span>
+          <select id="budget-filter">
+            <option value="0">Any amount</option>
+            <option value="500">$500 or more</option>
+            <option value="1000">$1,000 or more</option>
+            <option value="2000">$2,000 or more</option>
           </select>
         </label>
       </div>

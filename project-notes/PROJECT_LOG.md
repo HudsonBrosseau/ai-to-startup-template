@@ -10,6 +10,15 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 ## Work sessions
 
+### Session — 2026-11-27 — driver: Copilot
+
+- **Goal for this session:** Show businesses seeking to sponsor teams and let teams filter offers by sport, location, and budget.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "Can you change the find sponsors page so it actually shows businesses looking to sponsor sports teams. Add some made up local businesses and show how much money they're willing to offer where they're located and what sports they want to sponsor. Also add filters so teams can search by sport, location and budget. Keep the colours and layout the same though."
+- **What worked:** Added fictional local business offers with amounts, locations, and sports, plus working sponsor-search filters while retaining the existing colour palette and card layout.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
 ### Session — 2026-11-01 — driver: Dave
 
 - **Goal for this session:** Create the initial NextPlay Sports prototype project and set up the starter website files.

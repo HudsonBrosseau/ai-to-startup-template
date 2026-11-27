@@ -246,6 +246,21 @@ h1 { line-height: 1.2; color: var(--navy); }
   border-radius: var(--radius);
   background: var(--surface);
 }
+.opportunity-details {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  list-style: none;
+  border-radius: 8px;
+  background: var(--surface-soft);
+  color: var(--text);
+  font-size: 0.92rem;
+}
+.opportunity-details li + li {
+  margin-top: 4px;
+}
+.opportunity-details strong {
+  color: var(--brand-dark);
+}
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));

@@ -77,6 +77,9 @@
   const grid = document.getElementById("listing-grid");
   const searchBox = document.getElementById("search-box");
   const categoryFilter = document.getElementById("category-filter");
+  const sportFilter = document.getElementById("sport-filter");
+  const locationFilter = document.getElementById("location-filter");
+  const budgetFilter = document.getElementById("budget-filter");
   const emptyMessage = document.getElementById("empty-message");
   const savedCount = document.getElementById("saved-count");
   const exploreHeading = document.getElementById("explore-heading");
@@ -89,8 +92,8 @@
       exploreIntro.textContent = "Browse youth teams seeking local business support.";
     } else if (pathway === "team") {
       categoryFilter.value = "Team";
-      exploreHeading.textContent = "Sponsorship opportunities for teams";
-      exploreIntro.textContent = "Browse business and sponsorship opportunities for youth sports teams.";
+      exploreHeading.textContent = "Find sponsors";
+      exploreIntro.textContent = "Explore fictional local businesses, their sponsorship offers, locations, and sports of interest.";
     }
     renderListings();
   }
@@ -114,6 +117,26 @@
 
     const text = document.createElement("p");
     text.textContent = item.description;
+
+    if (item.sponsorshipAmount !== undefined) {
+      const details = document.createElement("ul");
+      details.className = "opportunity-details";
+
+      [
+        ["Sponsorship offer", "$" + item.sponsorshipAmount.toLocaleString()],
+        ["Business location", item.location],
+        ["Sports", item.sports.join(", ")]
+      ].forEach(function (detail) {
+        const row = document.createElement("li");
+        const label = document.createElement("strong");
+        label.textContent = detail[0] + ": ";
+        row.append(label, document.createTextNode(detail[1]));
+        details.append(row);
+      });
+      card.append(tag, title, text, details);
+    } else {
+      card.append(tag, title, text);
+    }
 
     const isSaved = savedIds.indexOf(item.id) !== -1;
     const button = document.createElement("button");
@@ -146,7 +169,7 @@
     actions.className = "card-actions";
     actions.append(button, requestButton);
 
-    card.append(tag, title, text, actions, confirmation);
+    card.append(actions, confirmation);
     return card;
   }
 
@@ -163,14 +186,30 @@
   function renderListings() {
     const query = searchBox.value.trim().toLowerCase();
     const category = categoryFilter.value;
+    const sport = sportFilter.value;
+    const location = locationFilter.value;
+    const minimumOffer = Number(budgetFilter.value);
+    const usingSponsorFilters = sport !== "All" || location !== "All" || minimumOffer > 0;
     const matches = LISTINGS.filter(function (item) {
-      const text = (item.name + " " + item.category + " " + item.description).toLowerCase();
-      const matchesQuery = text.indexOf(query) !== -1;
+      const searchableText = [
+        item.name,
+        item.category,
+        item.description,
+        item.location || "",
+        item.sports ? item.sports.join(" ") : "",
+        item.sponsorshipAmount === undefined ? "" : String(item.sponsorshipAmount)
+      ].join(" ").toLowerCase();
+      const matchesQuery = searchableText.indexOf(query) !== -1;
       const matchesCategory = category === "All"
         || (category === "Team"
-          ? item.category === "Business Opportunity" || item.category === "Sponsorship Opportunity"
+          ? item.sponsorshipAmount !== undefined
           : item.category === category);
-      return matchesQuery && matchesCategory;
+      const matchesSponsorFilters = !usingSponsorFilters
+        || (item.sponsorshipAmount !== undefined
+          && (sport === "All" || item.sports.indexOf(sport) !== -1)
+          && (location === "All" || item.location === location)
+          && item.sponsorshipAmount >= minimumOffer);
+      return matchesQuery && matchesCategory && matchesSponsorFilters;
     });
 
     grid.replaceChildren.apply(grid, matches.map(makeCard));
@@ -182,6 +221,9 @@
 
   searchBox.addEventListener("input", renderListings);
   categoryFilter.addEventListener("change", renderListings);
+  sportFilter.addEventListener("change", renderListings);
+  locationFilter.addEventListener("change", renderListings);
+  budgetFilter.addEventListener("change", renderListings);
 
   // ----------------------------------------------------------
   // 5. Start up.
