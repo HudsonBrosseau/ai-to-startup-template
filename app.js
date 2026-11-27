@@ -93,7 +93,7 @@
     } else if (pathway === "team") {
       categoryFilter.value = "Team";
       exploreHeading.textContent = "Find sponsors";
-      exploreIntro.textContent = "Explore fictional local businesses, their sponsorship offers, locations, and sports of interest.";
+      exploreIntro.textContent = "Explore fictional businesses, their made-up sponsorship offers, imaginary locations, and sports of interest.";
     }
     renderListings();
   }

@@ -12,6 +12,15 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 ### Session — 2026-11-27 — driver: Copilot
 
+- **Goal for this session:** Ensure all website businesses, sponsors, teams, locations, and sponsorship information are fictional.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "Make sure all businesses, sponsors, sports teams and sponsorship information on the website are completely fictional. dont use any real company names or information"
+- **What worked:** Replaced generic and real-world place references in listings with invented businesses, teams, and locations; clarified the fictional-data notice on the site.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
+### Session — 2026-11-27 — driver: Copilot
+
 - **Goal for this session:** Add a network effects simulation with adjustable business and team counts.
 - **Key prompts we gave Copilot** (paste the important ones):
   1. "add a networks effects page that shows how how the website gets more useful as more businesses and sports teams join, add two sliders that lets people change the numbers of businesses and teams and can you show how many sponsorship connections can be made, make sure its labeled a simulation"
