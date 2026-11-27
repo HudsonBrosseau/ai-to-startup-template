@@ -12,6 +12,15 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 ### Session — 2026-11-27 — driver: Copilot
 
+- **Goal for this session:** Improve the website experience on mobile screens.
+- **Key prompts we gave Copilot** (paste the important ones):
+  1. "make sure website it compatible on mobile"
+- **What worked:** Updated the small-screen layout so navigation wraps, pathways and simulation controls stack, filters fill the screen width, and card actions remain usable.
+- **What broke, and how we fixed it:** Nothing broke.
+- **Committed?** no
+
+### Session — 2026-11-27 — driver: Copilot
+
 - **Goal for this session:** Ensure all website businesses, sponsors, teams, locations, and sponsorship information are fictional.
 - **Key prompts we gave Copilot** (paste the important ones):
   1. "Make sure all businesses, sponsors, sports teams and sponsorship information on the website are completely fictional. dont use any real company names or information"
