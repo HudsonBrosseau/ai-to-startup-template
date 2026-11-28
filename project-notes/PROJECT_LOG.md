@@ -128,5 +128,8 @@ Everything we wanted but faked or left out — real logins, a real database, pay
 ## Reflection (fill in at the end)
 
 1. What surprised you most about building software with AI?
+i was suprised about how easy it is to make a website with git hub, its a really great tool. I was also suprised about how quickly the promps were coded and the website was updated. I found it quite fun building my own website and i was suprised how much fun that part of the assignment was, it was cool to play around with all the different tools.
 2. Which parts were easy, and which were hard? Why do you think that is?
+The hardest part of the assignment was actually understanding how github worked and how to use all the different setting within the website. The easiest part was making my own website, and adding colour and playing around with all the different settings.
 3. If a competitor had the same AI tool, how long would it take them to copy your site?
+It wouldnt take long to copy my site, the whole point is building connections and being better at creating trust, connections, and compenents to creating a network thats hard to mimic.
