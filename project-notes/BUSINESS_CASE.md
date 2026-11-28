@@ -44,8 +44,25 @@ A competitor with a bigger budget could completely copy NextPlay Sports website,
 
 ## 5. Cloud and operations
 
-What would it take to run this for real? Which parts would you buy as cloud services (SaaS, PaaS, IaaS), and what are the risks of relying on them?
+SAAS: NextPlay Sports can use a account authentication system to manage logins and keep track of customers, NextPlay Sports can also use a payment service to handle sponsorship payments and to collect the 5% commission owed per transaction. This would help with reducing the development costs and not developing everything myself.
+
+PaaS: I could use a database that is managed to store user profiles, every sponsorship agreements and every transaction to document the history on NextPlay sports. NextPlay could use a cloud service to have more capacity as the website grows. PaaS would be more preferable because IaaS would provide more control over the service but it also requires more knowledge. 
+
+The risks of cloud services is that if a cloud provider has an outage customers would not be able to access the website, providers could also increase their expenses for there services which would increase NextPlay Sports operating expenses. NextPlay sports could minimize these risks with a backup plan to switch providers, and they could also have data backups and security measures for the safety of the company and the customers.
 
 ## 6. Risks and ethics
 
-What could go wrong — for your customers, their data, or society? What would you do about it?
+
+One thing that could go wrong for my customers is their data privacy, NextPlay would hold information, sponsorship agreements and transaction history, a breach of data would not be good for customers private information, we can reduce these risks by having a secure login system and restricting access to customer data unless it is permitted.
+
+Another thing that could go wrong is fake businesses that are not planning on providing the funding for sponsorships on NextPlay Sports. NextPlay Sports will verify businesses and sports teams, and we could have a monitoring system for unusual activity on the website or a report service for reporting fraudulent businessesor teams. 
+
+Lots of athletes would be under the age of 18, NextPlay sports will require parents or coaches ro run the accounts for the sports teams and players involved, we can also add a parental consent option for a sport team to be on the website.
+
+
+
+AI reflection: i used chatgpt to brainstorm ideas for NextPlay sports and develop outlines, i used github for making and coding the needs for creating the website.
+
+
+
+
