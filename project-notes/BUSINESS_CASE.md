@@ -20,21 +20,27 @@ NextPlay Sports can expand without needing an actuall physical location in many 
 
 ## 3. Network effects
 
-Does your product get more valuable as more people use it?
-
-- Is it a **one-sided** or **two-sided** market? Who are the sides?
-- Where does the extra value come from as the network grows?
-- How would you solve the "empty network" problem at launch?
-- Point to the part of your prototype that shows this.
 NextPlay Sports operates as a two sided market, because one side is youth sports teams seeking financial support for their equipment, fees and trevel expenses. The other side is businesses looking for advertising and sponsorship opportunities, both sides benefit eachother and from the services that NextPlay Sports has to offer.
+
+The extra value comes from more business joining, that leads to more funding opportunities, and then more teams joining leads to more more advertising opportunities for businesses. NextPlay Sports has a cross-sided network effect, customers on NextPlay have more choices and better opportunities for finding good partnerships that match the businesses and teams needs, the network can become valuable to longer users and not just more profitiable.
+
+To solve the empty network,(the cold start problem) NextPlay Sports will target one specific region and personally contact local businesses and sports teams to gain users. NextPlay Sports could offer free accsess and maybe not add the 5% commision fee for the first users. Once a network is established NextPlay sports can expand into new regions and communnities.
+
+NextPlay Sports has a networks effects page that shows the potential sponsorhip connections for businesses and sports teams, there are two sliders that represent businesses and sports teams. NextPlay Sports example on their website shows the 130 business and 100 teams on the space can have 13,000 possible connections, theses are not real connections and not garunteed sponsorships but actual sponsorships depend on location, budget and sports. More users on either side increases opportunities for the opposite side.
 
 ## 4. Can it be copied? (the moat question)
 
-Anyone in this class could rebuild your website in a weekend with the same AI tool. So the code is **not** your competitive advantage.
+Competitors could create a similar webtsite using Artificial Intelligence, the website itself is not a competitive advantage because it can be copied, but thats not the real advantage. The real advantage would come from data, relationships in the community that uses the website, and a strong established network of users. 
 
-- What about your business is **valuable, rare, hard to imitate and well-organized** (VRIN)?
-- What would a competitor with a bigger budget need to copy you, and how long would it take?
-- Which of your advantages get *stronger* over time (data, network, brand, switching costs)?
+A strength of NextPlay Sports is Business relationships, a valuable reason for this is that strong relationships with businesses and sports teams can generate healthy sponsorship agreements. It can be rare the competitors might not have the same relations and established conneections locally. This means that it is Hard to Imitate trust and relationships, that takes tie to develop. Competitors can still build other relationships, so that means that this advantage is not fully protected.
+
+Customer data is another component that is valuable to NextPlay sports, early sponsorship agreements and things that customers prefer could improve future matching and making the right decisions for customers on NextPlay sports. Competitors would not have access to NextPlay Sports older data, meaning that it would be hard for them to copy the changes the company has made. Collecting older data takes time, which makes it hard to imitate NextPlay Sports older data. A Non-substitutable part of NextPlay Sports customer data is that other competitiors could collect their own data but they would not have the same history.
+
+Established Networks is another area of NextPlay Sports that is valuable becuase a larger network provides more sponsorship opportunities from businesses and sports teams in the community. An established local marketplace is hard to find anywhere else, and that is NextPlay Sports idea. Established networks would be hard to imitate because competitors would have to overcome the problem of having no customers on their website, especially locally because NextPlay Sports already has done that. Businesses and teams could still find sponsorships through social media, personal connections, or competitors, so NextPlay Sports is not entirely non-substitutable. NextPlay Sports can be harder to compete with as it grows, but customers are not prevented from going somewhere else.
+
+A competitor with a bigger budget could completely copy NextPlay Sports website, they would have to spend money on components like advertising, recruiting customers and having trust to establish a strong network. It could take months or years for a competitor to build a comparable network. For NextPlay Sports, data, brand reputation and relationships with customers could become stronger over time, especially in the right communities and a place with lots of youth sports. It would be hard for NextPlay Sports to have a strong moat right out the gate, but it can develop as the business grows and be hard to copy later on when NextPlay Sports has loyal customers, and a great reputation.
+
+
 
 ## 5. Cloud and operations
 
